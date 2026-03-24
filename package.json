@@ -1,0 +1,25 @@
+{
+    "name": "testingec2",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "start": "nodemon index"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Harkesh-966/testingec2.git"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "bugs": {
+        "url": "https://github.com/Harkesh-966/testingec2/issues"
+    },
+    "homepage": "https://github.com/Harkesh-966/testingec2#readme",
+    "dependencies": {
+        "express": "^5.2.1",
+        "nodemon": "^3.1.14"
+    }
+}
